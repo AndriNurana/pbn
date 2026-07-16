@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Pelatihan Anggota",
+  "description": "Sistem Manajemen Pelatihan Anggota dengan Dashboard Progres dan Data Peserta sesuai dengan desain template dan ERD",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
